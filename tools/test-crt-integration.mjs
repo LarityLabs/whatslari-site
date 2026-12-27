@@ -148,5 +148,10 @@ for (const [audio, expectedHash] of Object.entries(approvedAudio)) {
 assert.doesNotMatch(controller, /\b[A-Z]:\\[^\\\s]+(?:\\[^\\\s]+)+/i, 'absolute local Windows paths must not ship in the public controller');
 const publicSnapshot = JSON.parse(await fs.readFile(path.join(root, 'data/approved/snapshot.json'), 'utf8'));
 assert.equal(publicSnapshot.status, 'approved');
-assert.equal(publicSnapshot.experiments.length, 5, 'CRT integration build preserves the current reviewed public research snapshot');
+assert.equal(publicSnapshot.entryCount, 33, 'CRT integration build preserves the current reviewed public research snapshot');
+assert.equal(publicSnapshot.experiments.length, 14);
+assert.equal(publicSnapshot.capabilities.length, 3);
+assert.equal(publicSnapshot.milestones.length, 15);
+assert.equal(publicSnapshot.metrics.length, 1);
+assert.equal(publicSnapshot.experiments.length + publicSnapshot.capabilities.length + publicSnapshot.milestones.length + publicSnapshot.metrics.length, publicSnapshot.entryCount);
 process.stdout.write('CRT rendering and branding integration checks passed.\n');

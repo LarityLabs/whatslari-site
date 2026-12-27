@@ -17,8 +17,6 @@ FONT_DIR = Path("C:/Windows/Fonts")
 FONTS = {
     "sans": ImageFont.truetype(str(FONT_DIR / "segoeui.ttf"), 36),
     "sans_bold": ImageFont.truetype(str(FONT_DIR / "seguisb.ttf"), 36),
-    "title": ImageFont.truetype(str(FONT_DIR / "georgia.ttf"), 68),
-    "title_bold": ImageFont.truetype(str(FONT_DIR / "georgiab.ttf"), 68),
     "mono": ImageFont.truetype(str(FONT_DIR / "consola.ttf"), 16),
     "small": ImageFont.truetype(str(FONT_DIR / "segoeui.ttf"), 22),
 }
@@ -39,18 +37,22 @@ CARDS = [
     ("about", "LARITY LABS · OUR MISSION", "Intelligence you can own.\nLearning you can verify.", True),
 ]
 
-def fit_font(text, font, max_width):
+def wrap_title(text, font, max_width):
     draw = ImageDraw.Draw(Image.new("RGB", (2, 2)))
-    if draw.textbbox((0, 0), text, font=font)[2] <= max_width:
-        return font
-    size = font.size
-    family = "georgia.ttf" if font == FONTS["title"] else "georgiab.ttf"
-    while size > 42:
-        size -= 2
-        candidate = ImageFont.truetype(str(FONT_DIR / family), size)
-        if draw.textbbox((0, 0), text, font=candidate)[2] <= max_width:
-            return candidate
-    return ImageFont.truetype(str(FONT_DIR / family), 42)
+    lines = []
+    for paragraph in text.split("\n"):
+        words = paragraph.split()
+        line = ""
+        for word in words:
+            candidate = f"{line} {word}".strip()
+            if not line or draw.textbbox((0, 0), candidate, font=font)[2] <= max_width:
+                line = candidate
+            else:
+                lines.append(line)
+                line = word
+        if line:
+            lines.append(line)
+    return lines
 
 def render_card(name, eyebrow, title, dark):
     bg = (5, 9, 8) if dark else (243, 242, 236)
@@ -68,11 +70,14 @@ def render_card(name, eyebrow, title, dark):
     logo.thumbnail((400, 124), Image.Resampling.LANCZOS)
     image.paste(logo, (86, 76), logo)
     draw.text((88, 226), eyebrow.upper(), fill=accent, font=FONTS["mono"])
-    title_lines = title.split("\n")
-    size = 68 if max(map(len, title_lines)) < 29 else 60
+    size = 68 if max(map(len, title.split("\n"))) < 29 else 60
     title_font = ImageFont.truetype(str(FONT_DIR / "georgia.ttf"), size)
+    title_lines = wrap_title(title, title_font, 900)
+    while len(title_lines) > 4 and size > 42:
+        size -= 2
+        title_font = ImageFont.truetype(str(FONT_DIR / "georgia.ttf"), size)
+        title_lines = wrap_title(title, title_font, 900)
     for index, line in enumerate(title_lines):
-        title_font = fit_font(line, title_font, 900)
         draw.text((84, 290 + index * (size + 8)), line, fill=ink, font=title_font)
     draw.text((88, 543), "Intelligence you can own. Learning you can verify.", fill=muted, font=FONTS["small"])
     draw.text((W - 278, 548), "WHATSLARI.COM", fill=accent, font=FONTS["mono"])

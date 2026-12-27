@@ -233,7 +233,7 @@ assert.match(binaryOcean,/new MutationObserver\(\(\) => applyCurrentTheme\(\)\)/
 assert.doesNotMatch(binaryOcean,/document\.body\.classList\.toggle\('light'/,'the ocean does not override the website theme');
 await fs.access(path.join(root,'dist/assets/activity.css'));
 const timelinePage = await fs.readFile(path.join(root,'dist/research/timeline/index.html'),'utf8');
-assert.equal((timelinePage.match(/<details>/g)||[]).length,6,'approved timeline entries have expandable evidence details');
+assert.equal((timelinePage.match(/<details>/g)||[]).length,snapshot.milestones.length,'approved timeline entries have expandable evidence details');
 assert.match(timelinePage,/Related research:/);
 const discussionRoutes = ['/research/','/research/experiments/','/research/capabilities/','/research/timeline/','/research/methods/','/research/verification-and-claim-scope/','/community/'];
 for (const route of discussionRoutes) {
@@ -291,13 +291,17 @@ assert.match(robots, /User-agent: \*\s+Allow: \/\s+Sitemap: https:\/\/whatslari\
 
 for (const row of snapshot.experiments) assert.ok(communityPage.includes(`/research/experiments/${row.id}/#discussion-title`), `community discussion discovery links to ${row.id}`);
 assert.equal(snapshot.status, 'approved');
-assert.equal(snapshot.experiments.length, 5, 'the authorized public snapshot contains five experiments');
+assert.equal(snapshot.entryCount, 33, 'the authorized public snapshot contains the exact append-only publication');
+assert.equal(snapshot.experiments.length, 14);
 assert.equal(snapshot.capabilities.length, 3);
-assert.equal(snapshot.milestones.length, 6);
-assert.equal(snapshot.metrics.length, 0);
+assert.equal(snapshot.milestones.length, 15);
+assert.equal(snapshot.metrics.length, 1);
 assert.deepEqual(new Set(snapshot.experiments.map(row => row.id)), new Set([
   'blank-workspace-javascript-construction','go-planner-research-to-construction','stateful-relational-induction',
-  'five-bounded-coding-lanes','recap-bounded-language-and-composition'
+  'five-bounded-coding-lanes','recap-bounded-language-and-composition',
+  'nov11-recap-acceptance-failed','nov26-b6-contextual-composition-series','nov28-b6-dialogue-transfer-programs',
+  'nov30-r90-bulk-retrieval-limits','nov30-r13-composition-probes-rolled-back','dec27-c17-v34-removal-limit',
+  'dec27-c17-v36-numeric-transfer','dec27-c17-v37-provisional-local-score','dec27-c17-v39-bounded-no-save-task'
 ]));
 assert.ok(!snapshot.experiments.some(row => row.id === 'learning-state-verification-and-rollback'), 'the held lifecycle record is excluded from the public snapshot');
 assert.ok(!pages.includes(path.join('research','experiments','learning-state-verification-and-rollback','index.html')), 'the held lifecycle record has no generated public article');
@@ -319,8 +323,12 @@ for (const row of snapshot.experiments) {
     'five-bounded-coding-lanes':5,
     'recap-bounded-language-and-composition':6
   };
-  assert.equal(widget?.mapping,'number',`${row.id} keeps its existing discussion after the canonical route moves`);
-  assert.equal(widget?.term,discussionNumbers[row.id],`${row.id} remains linked to its seeded discussion`);
+  if (discussionNumbers[row.id]) {
+    assert.equal(widget?.mapping,'number',`${row.id} keeps its existing discussion after the canonical route moves`);
+    assert.equal(widget?.term,discussionNumbers[row.id],`${row.id} remains linked to its seeded discussion`);
+  } else {
+    assert.equal(widget?.mapping,'pathname',`${row.id} uses its canonical-path discussion mapping`);
+  }
   assert.match(article, /<meta name="robots" content="index,follow"/);
 }
 assert.equal((researchHub.match(/id="live-feed"/g) || []).length, 1, 'Research presents the approved article set in one feed');

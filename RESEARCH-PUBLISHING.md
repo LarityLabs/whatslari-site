@@ -28,6 +28,20 @@ When a report fingerprint changes, use `npm run research:rebind` to inspect a ha
 4. Run `npm run research:export` only after the owner has approved the exact records. Export preserves the previous approved snapshot for rollback; it does not push or deploy.
 5. Run the site tests, `npm run check`, and `npm run build` before considering a local preview.
 
+### Append-only additions when older queue approvals are stale
+
+The full validator and `research:export` continue to require current approval for every staged queue record. When publishing newly approved records into an existing snapshot whose older queue rows have stale approvals or unapproved edits, use `npm run research:append-export` after the normal record-by-record review. It requires current-source approvals for every new queue ID and rejects approvals for IDs already in the snapshot. It validates the new records, their source references, content hashes, privacy, and decision-history chain; carries all existing records from the validated approved snapshot, even when an older row is absent from the staging queue; and archives the previous snapshot byte-for-byte. Edits to existing queue rows are excluded from the new snapshot and remain subject to the correction workflow.
+
+Run a no-write check first:
+
+```powershell
+$env:LARI_EXPORT_PREFLIGHT_ONLY = '1'
+npm run research:append-export
+Remove-Item Env:LARI_EXPORT_PREFLIGHT_ONLY
+```
+
+Only run `npm run research:append-export` without the preflight flag after the exact additions have passed review and the preview reports the intended IDs and count. The command updates the local snapshot only; it does not commit, push, or deploy.
+
 To restore a previously exported and retained snapshot locally, use `npm run research:rollback -- snapshot-YYYYMMDDhhmmss "reason for rollback"`. The command validates both snapshots, preserves the current one in immutable history, records a private rollback audit entry, and never publishes remotely.
 
 Current approval state is a schema-3 projection of `private-review/decision-events.jsonl`. Existing schema-2 receipts and decisions are archived byte-for-byte on first review and entered as legacy events; legacy events preserve history but never authorize a newer source identity. The event log uses a SHA-256 linked sequence to detect edits to individual events or chain links. It is not a digital signature and does not independently authenticate the reviewer's real-world identity.

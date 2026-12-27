@@ -90,11 +90,13 @@ export async function recomputeSourceEntry({ entry, reportText, sourceRoot, prop
   return { errors, sectionSha256, references, evidenceDigest: expectedEvidenceDigest, expectedDraft };
 }
 
-export async function validateApprovalSet({ records, approval, scan, reportText, sourceRoot, decisionEvents, proposalManifest, proposalBytes, editorialBytes }) {
+export async function validateApprovalSet({ records, approval, scan, reportText, sourceRoot, decisionEvents, proposalManifest, proposalBytes, editorialBytes, allowPendingApprovalSubset = false }) {
   const errors = [];
   const identity = reportIdentity(reportText || '');
   if (approval?.schemaVersion !== 3) errors.push('legacy approval receipts are historical only; current-source owner reauthorization is required');
-  if (approval?.status !== 'approved') errors.push('approval manifest is not active for the current source identity');
+  const approvalStatusUsable = approval?.status === 'approved'
+    || (allowPendingApprovalSubset && approval?.status === 'pending-current-source-authorization');
+  if (!approvalStatusUsable) errors.push('approval manifest is not active for the current source identity');
   if (!Array.isArray(records) || !Array.isArray(approval?.records) || !Array.isArray(approval?.recordIds)) errors.push('records and per-record approvals must be arrays');
   const recordIds = (records || []).map(row => row?.id);
   if (new Set(recordIds).size !== recordIds.length) errors.push('review queue contains duplicate stable public IDs');

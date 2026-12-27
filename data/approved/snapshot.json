@@ -1,15 +1,15 @@
 {
   "schemaVersion": 2,
-  "snapshotId": "snapshot-20261105150054",
+  "snapshotId": "snapshot-20261227144955",
   "status": "approved",
-  "publishedAt": "2026-11-05T15:00:54.782Z",
-  "generatedAt": "2026-11-05T15:00:54.784Z",
-  "entryCount": 14,
+  "publishedAt": "2026-12-27T14:49:55.453Z",
+  "generatedAt": "2026-12-27T14:49:55.453Z",
+  "entryCount": 33,
   "sourceReport": {
-    "version": "Owner-reviewed LARI research source snapshot · 2026-11-04T19:38:58.695Z"
+    "version": "Owner-reviewed LARI source snapshot · 2026-12-27T10:41:59.002Z"
   },
-  "previousSnapshotId": "snapshot-20261031200340",
-  "contentDigest": "70ee4ede576829826c19b1e5e67b395560e566df098af9ea232bb62de46577a5",
+  "previousSnapshotId": "snapshot-20261105150054",
+  "contentDigest": "1a2786c0718cb376b20b2d63bbeb9e39343b6aa34f4a7cacfa606ef4bd9978ad",
   "experiments": [
     {
       "id": "blank-workspace-javascript-construction",
@@ -261,6 +261,246 @@
       "sourceFingerprint": null,
       "publishedAt": "2026-11-05T15:00:54.782Z",
       "lastReviewedAt": "2026-10-31T20:03:34.659Z"
+    },
+    {
+      "id": "nov11-recap-acceptance-failed",
+      "publishedAt": "2026-12-27T14:49:55.453Z",
+      "title": "RECAP composition did not pass independent content acceptance",
+      "summary": "A local composition run reported structural checks and exact-record ablation, but independent content acceptance failed and source identities did not match. This is a bounded negative result; it does not establish successful language learning, broad transfer, or a qualified capability.",
+      "status": "negative-result",
+      "verificationStatus": "unverified",
+      "lifecycleStatus": "candidate-only",
+      "sourceRecordId": "LARI research checkpoint",
+      "measuredAt": "2026-11-11",
+      "evaluationMethod": "Current canonical report section reviewed; primary artifacts were not independently re-executed in this publication review.",
+      "researchAreas": [
+        "Executable intelligence"
+      ],
+      "researchArea": "Executable intelligence",
+      "architectureComponent": "execution",
+      "result": "Structural checks and exact-record ablation were recorded; independent content acceptance failed.",
+      "limitations": "The report records a source-identity mismatch. Candidate result only; no outer qualification or promotion.",
+      "environment": "Local LARI research candidate; no production status inferred.",
+      "reportVersion": "LARI Full Report generated 2026-12-27T10:41:59.002Z",
+      "publicProvenance": "Source-bound report summary. The report section is the evidence source; this record does not claim independent artifact reproduction."
+    },
+    {
+      "id": "nov26-b6-contextual-composition-series",
+      "publishedAt": "2026-12-27T14:49:55.453Z",
+      "title": "B6 tested bounded semantic and contextual composition",
+      "summary": "B6 candidate work connected bounded natural-language access to existing executable policies, then tested semantic calculations and contextual follow-ups by composing retained operations. The report records local reference, reload, and ablation checks, while keeping the language forms bounded and qualification open.",
+      "status": "experimental",
+      "verificationStatus": "unverified",
+      "lifecycleStatus": "candidate-only",
+      "sourceRecordId": "LARI research checkpoint",
+      "measuredAt": "2026-11-26",
+      "evaluationMethod": "Current canonical report summary reviewed; its candidate results are report-derived and were not independently re-executed in this publication review.",
+      "researchAreas": [
+        "Language and reasoning",
+        "Executable composition"
+      ],
+      "researchArea": "Language and reasoning",
+      "architectureComponent": "execution",
+      "result": "The report describes bounded route access, semantic composition, and contextual follow-ups across candidate checkpoints.",
+      "limitations": "The work was researcher-directed candidate development. It does not establish autonomous acquisition, unrestricted conversation, or outer qualification.",
+      "environment": "Local LARI research candidate; no production status inferred.",
+      "reportVersion": "LARI Full Report generated 2026-12-27T10:41:59.002Z",
+      "publicProvenance": "Source-bound report summary. The report section is the evidence source; this record does not claim independent artifact reproduction."
+    },
+    {
+      "id": "nov28-b6-dialogue-transfer-programs",
+      "publishedAt": "2026-12-27T14:49:55.453Z",
+      "title": "Conversation candidates passed selected checks with transfer limits",
+      "summary": "The report summarizes candidate procedures for grounded follow-ups, generalized conversation, and typed programs. Selected development, reload, and ablation checks passed, while dialogue-transfer misses and regressions remained; human evaluation and outer qualification were not run, and autonomous task discovery was not established.",
+      "status": "experimental",
+      "verificationStatus": "unverified",
+      "lifecycleStatus": "candidate-only",
+      "sourceRecordId": "LARI research checkpoint",
+      "measuredAt": "2026-11-28",
+      "evaluationMethod": "Current canonical report section reviewed; primary artifacts were not independently re-executed in this publication review.",
+      "researchAreas": [
+        "Conversation and contextual reasoning",
+        "Transfer and persistence"
+      ],
+      "researchArea": "Conversation and contextual reasoning",
+      "architectureComponent": "execution",
+      "result": "Selected candidate-family checks passed; transfer misses and broader acceptance gaps remained.",
+      "limitations": "Local candidate evidence only. No human semantic evaluation, outer qualification, promotion, or broad autonomous-learning claim.",
+      "environment": "Local LARI research candidate; no production status inferred.",
+      "reportVersion": "LARI Full Report generated 2026-12-27T10:41:59.002Z",
+      "publicProvenance": "Source-bound report summary. The report section is the evidence source; this record does not claim independent artifact reproduction."
+    },
+    {
+      "id": "nov30-r90-bulk-retrieval-limits",
+      "publishedAt": "2026-12-27T14:49:55.453Z",
+      "title": "R90 bulk route and retrieval work retained coverage gaps",
+      "summary": "R90 candidates tested structured retrieval and bulk executable routes across local families. The report preserves weak concept coverage, failed typed-relation traversal, negative grounding cases, partial candidate artifacts, and the lack of outer qualification alongside the positive local checks.",
+      "status": "experimental",
+      "verificationStatus": "unverified",
+      "lifecycleStatus": "candidate-only",
+      "sourceRecordId": "LARI research checkpoint",
+      "measuredAt": "2026-11-30",
+      "evaluationMethod": "Current canonical report section reviewed; primary artifacts were not independently re-executed in this publication review.",
+      "researchAreas": [
+        "Native execution",
+        "Retrieval and grounding"
+      ],
+      "researchArea": "Native execution",
+      "architectureComponent": "execution",
+      "result": "Local candidate route and reference checks were recorded; expected-concept and typed-relation retrieval remained incomplete.",
+      "limitations": "Candidate-local measurements are not installed routing or independent qualification. No promotion occurred.",
+      "environment": "Local LARI research candidate; no production status inferred.",
+      "reportVersion": "LARI Full Report generated 2026-12-27T10:41:59.002Z",
+      "publicProvenance": "Source-bound report summary. The report section is the evidence source; this record does not claim independent artifact reproduction."
+    },
+    {
+      "id": "nov30-r13-composition-probes-rolled-back",
+      "publishedAt": "2026-12-27T14:49:55.453Z",
+      "title": "R13 composition probes were rejected and rolled back",
+      "summary": "A broad local curriculum passed candidate-family checks, but a bounded autonomous-composition probe rejected its proposal and restored the checkpoint without acquiring executable records. A fallback-selection failure and source-identity mismatch remained; outer qualification was not run.",
+      "status": "negative-result",
+      "verificationStatus": "unverified",
+      "lifecycleStatus": "candidate-only",
+      "sourceRecordId": "LARI research checkpoint",
+      "measuredAt": "2026-11-30",
+      "evaluationMethod": "Current canonical report section reviewed; primary artifacts were not independently re-executed in this publication review.",
+      "researchAreas": [
+        "Executable composition",
+        "Learning and persistence"
+      ],
+      "researchArea": "Executable composition",
+      "architectureComponent": "state",
+      "result": "The composition proposal was rejected and the checkpoint restored; no autonomous executable records were acquired.",
+      "limitations": "The positive curriculum checks do not establish independent composition or autonomous learning. Candidate artifacts were partial and unqualified.",
+      "environment": "Local LARI research candidate; no production status inferred.",
+      "reportVersion": "LARI Full Report generated 2026-12-27T10:41:59.002Z",
+      "publicProvenance": "Source-bound report summary. The report section is the evidence source; this record does not claim independent artifact reproduction."
+    },
+    {
+      "id": "dec27-c17-v34-removal-limit",
+      "publishedAt": "2026-12-27T14:49:55.453Z",
+      "title": "V34 exact-record removal did not establish record necessity",
+      "summary": "The retained and restored local candidate runs each report three executable tests passing. The exact-record-ablated run also reports that the same task passed. This does not establish that the removed record was necessary; the evidence covers one task only and grants no official M3 or beta qualification.",
+      "status": "negative-result",
+      "verificationStatus": "verified",
+      "lifecycleStatus": "candidate-only",
+      "sourceRecordId": "C17 v34",
+      "measuredAt": "2026-12-25",
+      "evaluationMethod": "One indexed local task result with retained, exact-removal, and restored outputs; no independent re-execution.",
+      "researchAreas": [
+        "Transfer and persistence"
+      ],
+      "researchArea": "Transfer and persistence",
+      "architectureComponent": "persistence",
+      "result": "The retained and restored outputs report three tests passing; the same task passed after exact-record removal.",
+      "limitations": "One local task only. This does not establish causal necessity, broad transfer, official M3 qualification, or beta readiness.",
+      "environment": "Local LARI research candidate; no production status inferred.",
+      "reportVersion": "LARI Full Report generated 2026-12-27T10:41:59.002Z",
+      "publicProvenance": "The source-indexed run files were byte-verified. This reports recorded results and does not claim independent reproduction.",
+      "measurements": {
+        "retainedRunTestsPassed": 3,
+        "restoredRunTestsPassed": 3,
+        "exactRecordAblatedTaskPassed": true
+      },
+      "measurementConditions": "One local candidate task; not a general M3 benchmark.",
+      "coldReloadResult": "Not measured as a general reload qualification.",
+      "causalAblationResult": "The task still passed after exact-record removal; necessity was not established.",
+      "transferResult": "One local task only; broad transfer qualification was not assessed."
+    },
+    {
+      "id": "dec27-c17-v36-numeric-transfer",
+      "publishedAt": "2026-12-27T14:49:55.453Z",
+      "title": "V36 recorded one numeric transfer with an ablation and restore control",
+      "summary": "One cold local candidate numeric-summary transfer reports three executable tests passing. The exact-record-ablated run failed verification; after restoration, the run again reports three tests passing. This is one task and one ablation/restore sequence, not broad transfer or official M3 qualification.",
+      "status": "experimental",
+      "verificationStatus": "verified",
+      "lifecycleStatus": "candidate-only",
+      "sourceRecordId": "C17 v36",
+      "measuredAt": "2026-12-25",
+      "evaluationMethod": "One indexed local numeric task with cold, exact-removal, and restore results; no independent re-execution.",
+      "researchAreas": [
+        "Transfer and persistence"
+      ],
+      "researchArea": "Transfer and persistence",
+      "architectureComponent": "persistence",
+      "result": "The cold transfer and restored outputs report three tests passing; the exact-record-ablated run failed verification.",
+      "limitations": "One task and one ablation/restore sequence. No broad transfer, official M3, or beta qualification is established.",
+      "environment": "Local LARI research candidate; no production status inferred.",
+      "reportVersion": "LARI Full Report generated 2026-12-27T10:41:59.002Z",
+      "publicProvenance": "The source-indexed run files were byte-verified. This reports recorded results and does not claim independent reproduction.",
+      "measurements": {
+        "coldTransferTestsPassed": 3,
+        "restoredTestsPassed": 3,
+        "ablatedRunVerified": false
+      },
+      "measurementConditions": "One task and one ablation/restore sequence; no breadth qualification.",
+      "coldReloadResult": "One cold candidate transfer was recorded; no general reload qualification.",
+      "causalAblationResult": "The ablated run failed verification and restoration recovered the reported pass.",
+      "transferResult": "One numeric-summary task only; broad transfer qualification was not assessed."
+    },
+    {
+      "id": "dec27-c17-v37-provisional-local-score",
+      "publishedAt": "2026-12-27T14:49:55.453Z",
+      "title": "V37 local 12 of 20 result remained provisional",
+      "summary": "A source-bound local summary records 12 accepted of 20 tasks and 12 sealed task checks. The official frozen M3 manifest was not recovered, so this remains a provisional local score with no official M3 or beta-gate credit.",
+      "status": "experimental",
+      "verificationStatus": "verified",
+      "lifecycleStatus": "candidate-only",
+      "sourceRecordId": "C17 v37",
+      "measuredAt": "2026-12-25",
+      "evaluationMethod": "Indexed local 20-task summary; the official frozen M3 task manifest was not recovered.",
+      "researchAreas": [
+        "Coding evaluation"
+      ],
+      "researchArea": "Coding evaluation",
+      "architectureComponent": "execution",
+      "result": "The local summary reports 12 accepted of 20 tasks and 12 sealed checks.",
+      "limitations": "The official frozen M3 task manifest was not recovered. This score is not official M3 qualification or a beta-gate pass.",
+      "environment": "Local LARI research candidate; no production status inferred.",
+      "reportVersion": "LARI Full Report generated 2026-12-27T10:41:59.002Z",
+      "publicProvenance": "The local summary bytes were byte-verified against the source index; the score is not official qualification.",
+      "measurements": {
+        "acceptedTasks": 12,
+        "totalTasks": 20,
+        "sealedChecksPassed": 12
+      },
+      "measurementConditions": "Local task set only; official frozen M3 manifest unavailable.",
+      "coldReloadResult": "Not established by this summary.",
+      "causalAblationResult": "Not measured by this summary.",
+      "transferResult": "No broad transfer qualification is established."
+    },
+    {
+      "id": "dec27-c17-v39-bounded-no-save-task",
+      "publishedAt": "2026-12-27T14:49:55.453Z",
+      "title": "V39 recorded one bounded no-save local CLI task pass",
+      "summary": "A source-bound receipt reports one bounded ordinary-CLI task passing its declared check, three independent cases, and two task-level outer cases. The run saved no durable state and did not change the provisional local score or qualify M3; the candidate was not installed or promoted.",
+      "status": "experimental",
+      "verificationStatus": "unverified",
+      "lifecycleStatus": "candidate-only",
+      "sourceRecordId": "C17 v39",
+      "measuredAt": "2026-12-27",
+      "evaluationMethod": "One ordinary standalone CLI no-save receipt; its task-level checks are not an official benchmark.",
+      "researchAreas": [
+        "Coding",
+        "Persistence"
+      ],
+      "researchArea": "Coding",
+      "architectureComponent": "execution",
+      "result": "The receipt reports one bounded task pass, no save, and no established durable retention.",
+      "limitations": "One receipt-reported task; no independent reproduction, durable retention, broad transfer, official M3 qualification, or beta readiness.",
+      "environment": "Local LARI research candidate; no production status inferred.",
+      "reportVersion": "LARI Full Report generated 2026-12-27T10:41:59.002Z",
+      "publicProvenance": "The receipt bytes match the current source boundary. The task result is receipt-reported and was not independently reproduced.",
+      "measurements": {
+        "declaredCheckPassed": true,
+        "independentCaseCount": 3,
+        "outerCaseCount": 2,
+        "saved": false
+      },
+      "measurementConditions": "One bounded local task; no-save; not an official M3 score.",
+      "coldReloadResult": "Not established; durable retention was not established.",
+      "causalAblationResult": "Not measured in this receipt.",
+      "transferResult": "One task only; broad transfer qualification was not assessed."
     }
   ],
   "capabilities": [
@@ -628,7 +868,241 @@
       "sourceFingerprint": null,
       "publishedAt": "2026-11-05T15:00:54.782Z",
       "lastReviewedAt": "2026-10-31T20:03:34.664Z"
+    },
+    {
+      "id": "nov25-b4-bulk-esu-checkpoint",
+      "publishedAt": "2026-12-27T14:49:55.453Z",
+      "title": "B4 bulk executable-state training remained unqualified",
+      "summary": "The B4 checkpoint grew a local executable-state candidate and recorded candidate-local checks. The report leaves outer qualification and production status at zero, with parts of the candidate and evaluation evidence unavailable.",
+      "status": "experimental",
+      "verificationStatus": "unverified",
+      "lifecycleStatus": "candidate-only",
+      "sourceRecordId": "LARI research checkpoint",
+      "measuredAt": "2026-11-25",
+      "evaluationMethod": "Current canonical report section reviewed; primary artifacts were not independently re-executed in this publication review.",
+      "researchAreas": [
+        "Executable-state training",
+        "Qualification"
+      ],
+      "researchArea": "Executable-state training",
+      "architectureComponent": "state",
+      "result": "Bulk candidate-state growth and local checks were reported; outer qualification was not run.",
+      "limitations": "The candidate census describes research state, not a public or production capability. Evidence is partial; no promotion occurred.",
+      "environment": "Local LARI research candidate; no production status inferred.",
+      "reportVersion": "LARI Full Report generated 2026-12-27T10:41:59.002Z",
+      "publicProvenance": "Source-bound report summary. The report section is the evidence source; this record does not claim independent artifact reproduction."
+    },
+    {
+      "id": "nov25-b5-bulk-esu-checkpoint",
+      "publishedAt": "2026-12-27T14:49:55.453Z",
+      "title": "B5 bulk executable-state checkpoint remained candidate-only",
+      "summary": "A second bulk-training checkpoint expanded the local candidate state and added executable policies and interaction programs. The report marks the candidate and evaluation artifact set as partial; qualification and production promotion remained at zero.",
+      "status": "experimental",
+      "verificationStatus": "unverified",
+      "lifecycleStatus": "candidate-only",
+      "sourceRecordId": "LARI research checkpoint",
+      "measuredAt": "2026-11-25",
+      "evaluationMethod": "Current canonical report section reviewed; primary artifacts were not independently re-executed in this publication review.",
+      "researchAreas": [
+        "Executable-state training",
+        "Qualification"
+      ],
+      "researchArea": "Executable-state training",
+      "architectureComponent": "state",
+      "result": "A larger candidate checkpoint and local test results were recorded without outer qualification.",
+      "limitations": "Candidate census and local checks do not establish installed capability, broad transfer, or production readiness.",
+      "environment": "Local LARI research candidate; no production status inferred.",
+      "reportVersion": "LARI Full Report generated 2026-12-27T10:41:59.002Z",
+      "publicProvenance": "Source-bound report summary. The report section is the evidence source; this record does not claim independent artifact reproduction."
+    },
+    {
+      "id": "nov30-r13-native-route-integration",
+      "publishedAt": "2026-12-27T14:49:55.453Z",
+      "title": "R13 integrated candidate routes across math and programming",
+      "summary": "A local R13 candidate connected mathematical routes and programming assets through a shared dispatcher. The report records held-out math and code behavior checks, but marks the artifact set partial and the integration unqualified and unpromoted.",
+      "status": "experimental",
+      "verificationStatus": "unverified",
+      "lifecycleStatus": "candidate-only",
+      "sourceRecordId": "LARI research checkpoint",
+      "measuredAt": "2026-11-30",
+      "evaluationMethod": "Current canonical report section reviewed; primary artifacts were not independently re-executed in this publication review.",
+      "researchAreas": [
+        "Native execution",
+        "Coding"
+      ],
+      "researchArea": "Native execution",
+      "architectureComponent": "execution",
+      "result": "Candidate route selection and bounded math/code checks were reported; outer qualification was not run.",
+      "limitations": "Local integration only. The checks do not establish arbitrary repository coding, a production route, or private-beta readiness.",
+      "environment": "Local LARI research candidate; no production status inferred.",
+      "reportVersion": "LARI Full Report generated 2026-12-27T10:41:59.002Z",
+      "publicProvenance": "Source-bound report summary. The report section is the evidence source; this record does not claim independent artifact reproduction."
+    },
+    {
+      "id": "dec01-r13-programming-context-integration",
+      "publishedAt": "2026-12-27T14:49:55.453Z",
+      "title": "R13 programming and conversation integration remained unqualified",
+      "summary": "A local R13 candidate added bounded source-generation assets and connected the normal execution route to conversation procedures. The report says the selected source was returned verbatim for isolated verification; candidate artifacts were partial and outer qualification and promotion did not occur.",
+      "status": "experimental",
+      "verificationStatus": "unverified",
+      "lifecycleStatus": "candidate-only",
+      "sourceRecordId": "LARI research checkpoint",
+      "measuredAt": "2026-12-01",
+      "evaluationMethod": "Current canonical report section reviewed; primary artifacts were not independently re-executed in this publication review.",
+      "researchAreas": [
+        "Coding",
+        "Conversation and contextual reasoning"
+      ],
+      "researchArea": "Coding",
+      "architectureComponent": "execution",
+      "result": "Local behavioral, wording, reload, and ablation checks were reported for authored candidate assets and bounded conversation cases.",
+      "limitations": "Bootstrap-authored assets and isolated verifier results do not establish autonomous program invention or broad repository coding.",
+      "environment": "Local LARI research candidate; no production status inferred.",
+      "reportVersion": "LARI Full Report generated 2026-12-27T10:41:59.002Z",
+      "publicProvenance": "Source-bound report summary. The report section is the evidence source; this record does not claim independent artifact reproduction."
+    },
+    {
+      "id": "dec01-r13-advanced-math-candidate",
+      "publishedAt": "2026-12-27T14:49:55.453Z",
+      "title": "R13 advanced-math and programming candidate stayed unqualified",
+      "summary": "The R13-B6 candidate recorded local checks across mathematical and programming families. Its bounded composition probe rejected a proposed gain and restored the prior checkpoint, leaving autonomous composition unestablished; artifact identity discrepancies and the absence of outer qualification remained.",
+      "status": "experimental",
+      "verificationStatus": "unverified",
+      "lifecycleStatus": "candidate-only",
+      "sourceRecordId": "LARI research checkpoint",
+      "measuredAt": "2026-12-01",
+      "evaluationMethod": "Current canonical report section reviewed; primary artifacts were not independently re-executed in this publication review.",
+      "researchAreas": [
+        "Advanced mathematics",
+        "Coding",
+        "Executable composition"
+      ],
+      "researchArea": "Advanced mathematics",
+      "architectureComponent": "execution",
+      "result": "Candidate-family checks passed, but the composition probe acquired no new records and outer qualification was not run.",
+      "limitations": "Local candidate only; no production promotion, broad autonomous learning, or private-beta gate credit.",
+      "environment": "Local LARI research candidate; no production status inferred.",
+      "reportVersion": "LARI Full Report generated 2026-12-27T10:41:59.002Z",
+      "publicProvenance": "Source-bound report summary. The report section is the evidence source; this record does not claim independent artifact reproduction."
+    },
+    {
+      "id": "dec12-r27-campaign-partial-acceptance",
+      "publishedAt": "2026-12-27T14:49:55.453Z",
+      "title": "R27 closed as a research campaign with acceptance still partial",
+      "summary": "The R27 campaign closed while functional acceptance remained partial. Some bounded checks and a portable replay passed review, but a communication subgate remained a no-go, broader acceptance was incomplete, and independent qualification and production promotion were not performed.",
+      "status": "experimental",
+      "verificationStatus": "unverified",
+      "lifecycleStatus": "candidate-only",
+      "sourceRecordId": "LARI research checkpoint",
+      "measuredAt": "2026-12-12",
+      "evaluationMethod": "Current canonical report section reviewed; primary artifacts were not independently re-executed in this publication review.",
+      "researchAreas": [
+        "Research governance",
+        "Qualification"
+      ],
+      "researchArea": "Research governance",
+      "architectureComponent": "governance",
+      "result": "R27 campaign closure was recorded; the combined candidate remained unqualified and unpromoted.",
+      "limitations": "Campaign closure is not capability acceptance. The report retains both successful subchecks and unresolved failures.",
+      "environment": "Local LARI research candidate; no production status inferred.",
+      "reportVersion": "LARI Full Report generated 2026-12-27T10:41:59.002Z",
+      "publicProvenance": "Source-bound report summary. The report section is the evidence source; this record does not claim independent artifact reproduction."
+    },
+    {
+      "id": "dec17-r28-internal-installation-status",
+      "publishedAt": "2026-12-27T14:49:55.453Z",
+      "title": "R28 internal development installation remained unqualified",
+      "summary": "The report and its source-bound installation receipt record an internal development install. The installed state had zero qualified ESUs; the source-tree runtime was separate development code, and the install did not qualify M2 or private beta.",
+      "status": "experimental",
+      "verificationStatus": "verified",
+      "lifecycleStatus": "candidate-only",
+      "sourceRecordId": "LARI research checkpoint",
+      "measuredAt": "2026-12-17",
+      "evaluationMethod": "The report section and its two linked source files were byte-checked against the current source boundary; no runtime was started.",
+      "researchAreas": [
+        "Model installation",
+        "Qualification"
+      ],
+      "researchArea": "Model installation",
+      "architectureComponent": "governance",
+      "result": "Internal development installation was recorded; qualification remained open and no external distribution was approved.",
+      "limitations": "This status applies to the recorded internal installation. It does not say a newer candidate was installed or promoted.",
+      "environment": "Local LARI research candidate; no production status inferred.",
+      "reportVersion": "LARI Full Report generated 2026-12-27T10:41:59.002Z",
+      "publicProvenance": "The installation status is receipt-reported and source-bound. It is not an independent capability qualification."
+    },
+    {
+      "id": "dec27-multifile-coding-frontier-open",
+      "publishedAt": "2026-12-27T14:49:55.453Z",
+      "title": "Broad multi-file coding acceptance remained open",
+      "summary": "The current report keeps broad source-code repair and unfamiliar-repository coding unqualified. It says the current frontier does not prove general coding completion and that no fresh broad M3 acceptance was run for this report.",
+      "status": "experimental",
+      "verificationStatus": "unverified",
+      "lifecycleStatus": "candidate-only",
+      "sourceRecordId": "LARI research checkpoint",
+      "measuredAt": "2026-12-27",
+      "evaluationMethod": "Current canonical report section reviewed; primary artifacts were not independently re-executed in this publication review.",
+      "researchAreas": [
+        "Coding",
+        "Qualification"
+      ],
+      "researchArea": "Coding",
+      "architectureComponent": "execution",
+      "result": "No fresh broad M3 acceptance result is reported; broader multi-file and unfamiliar-repository tasks remain open.",
+      "limitations": "This status does not negate bounded candidate tasks; those require their own current source-bound review and do not establish general coding capability.",
+      "environment": "Local LARI research candidate; no production status inferred.",
+      "reportVersion": "LARI Full Report generated 2026-12-27T10:41:59.002Z",
+      "publicProvenance": "Source-bound report summary. The report section is the evidence source; this record does not claim independent artifact reproduction."
+    },
+    {
+      "id": "dec27-m2-m5-private-beta-no-go",
+      "publishedAt": "2026-12-27T14:49:55.453Z",
+      "title": "Private beta remained no-go with acceptance gates open",
+      "summary": "The latest report keeps M2 through M5 acceptance open, identifies M4 as unqualified, and retains private beta at NO-GO. Campaign closure and local candidate tests do not mark those release gates complete; the report gives no private-beta launch date.",
+      "status": "experimental",
+      "verificationStatus": "unverified",
+      "lifecycleStatus": "candidate-only",
+      "sourceRecordId": "LARI research checkpoint",
+      "measuredAt": "2026-12-27",
+      "evaluationMethod": "Current canonical report section reviewed; primary artifacts were not independently re-executed in this publication review.",
+      "researchAreas": [
+        "Roadmap and qualification"
+      ],
+      "researchArea": "Roadmap and qualification",
+      "architectureComponent": "governance",
+      "result": "M2–M5 remain open, M4 is unqualified, and private beta is NO-GO.",
+      "limitations": "No public release or launch date is established by this status summary.",
+      "environment": "Local LARI research candidate; no production status inferred.",
+      "reportVersion": "LARI Full Report generated 2026-12-27T10:41:59.002Z",
+      "publicProvenance": "Source-bound report summary. The report section is the evidence source; this record does not claim independent artifact reproduction."
     }
   ],
-  "metrics": []
+  "metrics": [
+    {
+      "id": "dec17-r28-single-host-memory-sample",
+      "publishedAt": "2026-12-27T14:49:55.453Z",
+      "title": "One R28 execution sample measured peak process memory",
+      "summary": "One bounded R28 ordinary-execution sample recorded peak process RSS of 5,051,600 KiB, including full-model loading. This is a single-host observation and does not establish a minimum-memory requirement or hardware guarantee.",
+      "status": "experimental",
+      "verificationStatus": "unverified",
+      "lifecycleStatus": "candidate-only",
+      "sourceRecordId": "LARI research checkpoint",
+      "measuredAt": "2026-12-17",
+      "evaluationMethod": "Report-derived measurement; the raw sample was not independently reproduced in this publication review.",
+      "researchAreas": [
+        "Performance and resources"
+      ],
+      "researchArea": "Performance and resources",
+      "architectureComponent": "execution",
+      "result": "Recorded peak process RSS: 5,051,600 KiB in one bounded sample.",
+      "limitations": "One host and selected requests only. Warm latency and 16 GB compatibility were not established by this sample.",
+      "environment": "Local LARI research candidate; no production status inferred.",
+      "reportVersion": "LARI Full Report generated 2026-12-27T10:41:59.002Z",
+      "publicProvenance": "Source-bound report summary. This metric is not a hardware support claim.",
+      "measurements": {
+        "peakProcessRssKiB": 5051600
+      },
+      "measurementConditions": "One host; two fresh processes; includes model loading; no hardware guarantee."
+    }
+  ]
 }
